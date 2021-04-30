@@ -1,18 +1,18 @@
 Table of Contents:
 - [Prerequisites](#prerequisites)
-  - [Setting up the nightly toolchain](#setting-up-the-nightly-toolchain)
 - [Generating Rust glue](#generating-rust-glue)
 - [Generating static library](#generating-static-library)
 - [Running an example](#running-an-example)
-  - [Triangle](#triangle)
-  - [Compute](#compute)
-  - [Remote](#remote)
 
 ## Prerequisites
 Before getting started with wgpu, there are some necessary components that have to be installed and configured.
 
 To build wgpu-native:
 - [Rust compiler](https://www.rust-lang.org/)
+- [LLVM with CLang](https://rust-lang.github.io/rust-bindgen/requirements.html)
+  - On MacOS: No action required.
+  - On Linux: E.g. `yum install clang`.
+  - On Windows, LLVM can be installed via the binary release or using Chocolatey. Then set the `LIBCLANG_PATH` (default location is `C:\Program Files\LLVM\lib` (or `C:\Program Files (x86)\LLVM\lib` for x86).
 - (Windows only) Updated Windows SDK
 
 To build native examples:
@@ -36,11 +36,6 @@ To generate the wgpu static library, use the following command:
 make lib-native
 ```
 
-To generate the wgpu remote static library, use the following command:
-```bash
-make lib-remote
-```
-
 The static libraries will be located in the `target` folder in the root of the project.
 
 ## Running an example
@@ -58,4 +53,10 @@ make run-example-triangle
 To generate the Compute example, use the following command:
 ```bash
 make run-example-compute
+```
+
+### Capture
+To generate the Capture example, use the following command:
+```bash
+make run-example-capture
 ```
