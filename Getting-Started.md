@@ -22,6 +22,12 @@ To build native examples:
 
 To ensure the examples run correctly, it's also useful to ensure drivers for any installed graphics APIs (e.g. Vulkan, DirectX 12, etc.) are up-to-date.
 
+## Clone the repo
+You can clone the `wgpu-native` repo as you'd normally do, but you also need to initialize the submodules to populate the `ffi/webgpu-headers` directory:
+```bash
+git submodule update --init
+```
+
 ## Generating Rust glue
 
 TODO
