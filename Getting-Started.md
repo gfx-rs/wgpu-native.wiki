@@ -28,6 +28,13 @@ You can clone the `wgpu-native` repo as you'd normally do, but you also need to 
 git submodule update --init
 ```
 
+## Update Rust and Cargo
+You may need to do this once in a while:
+```
+rustup update
+cargo update
+```
+
 ## Generating Rust glue
 
 TODO
