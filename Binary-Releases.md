@@ -16,7 +16,7 @@ The binaries for Linux are build on [manylinux2010](https://github.com/pypa/many
 ## Creating a release
 
 To create a release (by devs with push-rights to this repo):
-* `git tag va.b.c.d`, with `a.b.c` the version of wgpu-core as specified in Cargo.toml, and `c` the "build number".
+* `git tag va.b.c.d`, with `a.b.c` the version of wgpu-core as specified in Cargo.toml, and `d` the "build number".
 * `git push v...`
 * Github Actions does the rest.
  
