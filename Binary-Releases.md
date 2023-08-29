@@ -11,7 +11,9 @@ The library provides a function to obtain the version number matching the Github
 
 ## Linux builds
 
-The binaries for Linux are build on [manylinux2010](https://github.com/pypa/manylinux), a Docker image based on CentOS 6 that is designed such that any binaries build on that system will work on a large variety of other Linux systems.
+The binaries for Linux are built using [manylinux](https://github.com/pypa/manylinux), a Docker image that is designed such that any binaries built would work on large variety of other Linux distributions.
+
+Currently wgpu-native uses [`manylinux_2_28`](https://github.com/gfx-rs/wgpu-native/blob/3b1bafd044df5fdfef37f82728ef3440f5c01c3b/.github/workflows/cd.yml#L40) version of manylinux image, because that's the only image that ships recent enough version of clang, which is unfortunately [required by the `bindgen` crate](https://rust-lang.github.io/rust-bindgen/requirements.html#clang). 
 
 ## Creating a release
 
